@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
         addLoading();
 
         try {
-            const response = await fetch('https://n8n-n8n.rvjcni.easypanel.host/webhook-test/bf76e619-f737-4d2f-9b7f-96b64e1b6b8d', {
+            const response = await fetch('https://n8n-n8n.rvjcni.easypanel.host/webhook/bf76e619-f737-4d2f-9b7f-96b64e1b6b8d', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'

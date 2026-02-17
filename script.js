@@ -32,10 +32,10 @@ document.addEventListener('DOMContentLoaded', () => {
     function addMessage(text, sender) {
         const messageDiv = document.createElement('div');
         messageDiv.classList.add('message', sender);
-        
+
         // Handle markdown-like line breaks if needed, currently plain text
         messageDiv.textContent = text;
-        
+
         chatMessages.appendChild(messageDiv);
         scrollToBottom();
     }
